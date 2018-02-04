@@ -1,0 +1,10 @@
+0. 科学上网 - Scientific Interneting
+因为 Python 很多 Package 可能是外面的源，所以需要科学上网，速度更快下载更稳定
+需要两个软件 Shadowsocks + Proxifier(给Anaconda软件翻墙用的)
+
+1. Anaconda环境:
+Anaconda是一个 Python 环境管理系统，可以想象成 Python 专门的虚拟机。你可以通过 Anaconda 安装各个不同版本的 Python ，同时每个 Python 和对应的 Package ，都在自己的沙盒环境内，互不干扰。
+
+按照官方教程安装
+
+2. PyCharm IDE:
