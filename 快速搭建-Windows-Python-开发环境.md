@@ -2,6 +2,10 @@
 
 因为 Python 很多 Package 可能是外面的源，所以需要科学上网，速度更快下载更稳定
 需要两个软件 Shadowsocks + Proxifier(给Anaconda软件翻墙用的)
+建议科学利用下面这三个软件：
+https://bwh1.net/
+http://shadowsocks.org/en/index.html
+http://proxifier.com/
 
 # 1. Anaconda环境:
 
