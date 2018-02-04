@@ -12,9 +12,13 @@ http://proxifier.com/
 
 # 1. Anaconda环境:
 
-Anaconda是一个 Python 环境管理系统，可以想象成 Python 专门的虚拟机。你可以通过 Anaconda 安装各个不同版本的 Python ，同时每个 Python 和对应的 Package ，都在自己的沙盒环境内，互不干扰。
+Anaconda 是一个 Python 环境管理系统，可以想象成 Python 专门的虚拟机。你可以通过 Anaconda 安装各个不同版本的 Python ，同时每个 Python 和对应的 Package ，都在自己的沙盒环境内，互不干扰。
 
 按照官方教程安装
+
+注意环境软件叫Conda，Anaconda是管理Conda环境的软件。
+
+在Conda环境内，可以使用pip
 
 # 2. PyCharm IDE:
 Community Edition
