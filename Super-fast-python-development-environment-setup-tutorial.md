@@ -12,4 +12,6 @@ Anaconda是一个 Python 环境管理系统，可以想象成 Python 专门的�
 # 2. PyCharm IDE:
 Community Edition
 
-Anaconda 路径问题，Windows电脑上Anaconda可能安装到了自定的路径，需要按这个方法把路径link上 https://stackoverflow.com/questions/47624777/pycharm-anaconda-installation-is-not-found
+Anaconda 路径问题，Windows 电脑上 Anaconda 可能安装到了自定的路径，需要按这个方法把路径 link 上 https://stackoverflow.com/questions/47624777/pycharm-anaconda-installation-is-not-found
+
+在Setting -> Interpreter 选择 Conda 。之后选择自己新创建的 Python 环境里面的 python.exe
