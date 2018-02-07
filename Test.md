@@ -1,1 +1,0 @@
-![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/%E4%B8%AD%E5%9B%BD%E5%90%88%E4%BD%9C.jpg)
