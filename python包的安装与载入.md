@@ -14,7 +14,9 @@
 
 ![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/interpreter.png?raw=true)
 
-4. 
+4. 进入新建的project，第一步先通过鼠标右键在deep_learning文件夹下新建一个python file，起名为“tensor_test”，然后在tensor_test.py里输入tensorflow的例子。control+shift+F10运行该命令，下面python console显示“Hello, TensorFlow!”，说明tensorflow已经成功安装。
+
+![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/run%20tensorflow.png?raw=true)
 
 
 
