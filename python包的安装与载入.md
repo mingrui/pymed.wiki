@@ -2,13 +2,19 @@
 
 ![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/%E5%88%9B%E5%BB%BA%E7%8E%AF%E5%A2%83.png?raw=true)
 
-2. 框1选择All，框2输入包的名字，然后点击框3的Apply，即可完成下包。
+2. 框1选择All，框2输入包的名字，如“tensorflow”，然后点击框3的Apply，即可完成下包。
 
 ![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/%E4%B8%8B%E5%8C%85.png?raw=true)
 
-3. 打开pycharm，创建一个新的project。
+3. 打开pycharm，创建一个新的project。随便起一个名字，比如deep_learning。然后选择一下interpreter（编译器）。Anaconda可以创建多个环境，每个环境里都有一套编译器。所以想通过project做什么事需要选相对应环境里的interpreter。点击红色箭头处进行interpreter的选择。
 
+![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/new%20project.png?raw=true)
 
+首选选择Conda environment，然后在interpreter里选择anaconda程序文件夹下的env（environment）子文件夹中在第1步里安装的环境相对应文件夹里的python.exe作为这个project的interpreter（如下图），这样就进入了之前用anaconda下载安装的“deep_learning”的环境。
+
+![Image of Yaktocat](https://github.com/mingrui/pymed/blob/master/interpreter.png?raw=true)
+
+4. 
 
 
 
